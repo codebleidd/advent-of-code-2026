@@ -1,0 +1,16 @@
+{
+	"name": "advent-of-code-2026",
+	"module": "index.ts",
+	"type": "module",
+	"private": true,
+	"scripts": {
+		"typecheck": "bun check"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.6.9",
+		"@types/bun": "latest"
+	},
+	"peerDependencies": {
+		"typescript": "^7"
+	}
+}
