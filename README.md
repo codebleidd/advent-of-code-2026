@@ -1,23 +1,25 @@
-# advent-of-code-2026
+# Advent of Code 2026
 
-To install dependencies:
+A Bun and TypeScript workspace for my Advent of Code 2026 solutions.
 
-```bash
+## Requirements
+
+- [Bun](https://bun.sh/)
+
+## Setup
+
+```sh
 bun install
 ```
 
-To run:
+## Run a solution
 
-```bash
-bun run index.ts
+```sh
+bun src/day-1/index.ts
 ```
 
-To type check:
+## Scripts
 
-```bash
-bun check
+```sh
+bun run typecheck
 ```
-
-Run `bun fmt` to format the code.
-
-This project was created using `bun init` in bun v1.4.5. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
